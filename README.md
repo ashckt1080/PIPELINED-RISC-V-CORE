@@ -7,7 +7,9 @@ This project was built primarily to **learn** RISC-V processor architecture by i
 The processor has passed **48 directed `riscv-tests` ISA tests** with branch prediction both enabled and disabled, as well as five application benchmarks in both configurations. Across the five benchmarks, enabling gshare reduces total execution cycles by **9.21%** and conditional branch mispredictions by **72.64%**. The FPGA implementation has been synthesized, placed, and routed for a **Xilinx Artix-7** device with internal timing met at **100 MHz**.
 
 **Simplified Pipeline Block Diagram**  
-*Implementation-specific datapath and control signals are omitted for clarity.*
+*Implementation-specific datapath and control signals are hidden for clarity.*
+
+![Pipeline Block Diagram](architecture.png)
 
 ## Pipeline Architecture
 
