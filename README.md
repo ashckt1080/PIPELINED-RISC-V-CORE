@@ -1,6 +1,6 @@
-# 5-Stage Pipelined RISCV CORE | RV32IM + Gshare Branch Predictor
+# Five-Stage Pipelined RISC-V CORE | RV32IM + Gshare Branch Predictor
 
-A 32-bit **RV32IM processor** implemented in Verilog with a classic **5-stage in-order pipeline**, a configurable **gshare dynamic branch predictor**, and separate native instruction- and data-memory interfaces.
+A 32-bit **RV32IM processor** implemented in Verilog with a classic **five-stage in-order pipeline**, a configurable **gshare branch predictor**, and separate native instruction- and data-memory interfaces.
 
 This project was built primarily to **learn** RISC-V processor architecture by implementing the datapath, control logic, hazards, forwarding, multi-cycle execution, dynamic branch prediction, memory interfaces, and FPGA integration stage by stage.
 
